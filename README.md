@@ -181,6 +181,22 @@ for decoy in decoy_nodes:
 
 ---
 
+## 🧪 Scenario C — Reference Harness & Baseline Simulator
+
+The `uct/scenario_c.py` module and associated tests/docs added in [PR #1](https://github.com/nmwebtech-byte/Universal-cycle-time/pull/1) are a **reference harness and baseline simulator** for Scenario C PI-loop stabilization. This work:
+
+- **Is not** a patch against a pre-existing production engine.
+- **Is** a deterministic, single-node reference implementation that validates the core controller math:
+  - Shortest-arc phase unwrapping via `atan2(sin(Δθ), cos(Δθ))`
+  - Integral anti-windup clamping
+  - Jam-aware integral damping during low-confidence windows
+  - Bounded adaptive gain scaling and control saturation
+- Establishes a regression test framework and documented baseline for future integration of the full multi-node pulsar-assisted Kuramoto swarm engine.
+
+See [`docs/scenario-c-validation.md`](./docs/scenario-c-validation.md) for full validation results and Task 2 status.
+
+---
+
 ## 🚀 Getting Started
 
 ### **Python Implementation**

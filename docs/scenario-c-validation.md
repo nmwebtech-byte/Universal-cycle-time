@@ -1,8 +1,10 @@
 # Scenario C PI-loop stabilization
 
+> **Scope note:** The work in PR #1 is a **reference harness and baseline simulator** for Scenario C control-loop stabilization. It is not a patch against a pre-existing production engine — the broader pulsar-assisted Kuramoto swarm engine is not yet present in this repository. This harness establishes the mathematical baseline and regression framework that future engine integration will build on.
+
 ## Root cause recreated in the new harness
 
-The repository did not yet contain runnable simulation code, so this branch adds a minimal deterministic Scenario C harness that recreates the reported failure mode and the fix side by side.
+The repository did not yet contain runnable simulation code, so this branch adds a minimal deterministic Scenario C reference harness that recreates the reported failure mode and the fix side by side.
 
 The unsafe controller diverges for the same reasons called out in the issue:
 
