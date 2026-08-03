@@ -23,6 +23,8 @@ UCT provides:
 - ✅ **Scalable reasoning** — From microseconds to orbital timescales
 - ✅ **Adaptive timing** — Nodes adjust internal UCT scale dynamically
 
+> **Repository status:** this repository currently includes reference engineering simulators and baseline validation harnesses for UCT concepts. These models are meant for analysis and iteration; they are not flight-certified timing engines.
+
 ---
 
 ## 🎯 Core Concepts
@@ -189,7 +191,7 @@ for decoy in decoy_nodes:
 git clone https://github.com/nmwebtech-byte/Universal-cycle-time.git
 cd Universal-cycle-time
 pip install -r requirements.txt
-python examples/uct_simulator.py
+python examples/uct_hybrid_estimator.py --clock-class DSAC --trials 4 --days 30
 ```
 
 ### **JavaScript/Node.js**
@@ -214,6 +216,7 @@ node.on('phase_update', (phase) => {
 
 ## 📚 Documentation
 
+- [UCT Hybrid Estimator Reference Model](./docs/uct-hybrid-estimator.md)
 - [Astrocore 2.1 Full Architecture](https://github.com/nmwebtech-byte/astrocore-uct)
 - [Temporal Mesh Intelligence (TMI) Spec](https://github.com/nmwebtech-byte/astrocore-uct)
 - [ChronoScale AI Time Standard](https://github.com/nmwebtech-byte/Time-intelligence-AI)
